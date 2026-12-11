@@ -29,7 +29,7 @@ const teenieSeasonMeta = {
 	},
 	7: {
 		label: '7기', title: '쥬얼스타 캐치! 티니핑', theme: '스테이지 티니핑', year: '2026', offset: 182,
-		desc: '로열 티니핑은 아이돌 그룹 티니즈로 활동하며, 전원이 폼 체인지를 하는 티니핑 본인 직접 변신 시스템이다.',
+		desc: '무대 공연과 관계 있는 티니핑. 로열 티니핑은 아이돌 그룹 티니즈로 활동하며, 전원이 폼 체인지를 하는 티니핑 본인 직접 변신 시스템이다.',
 		stream: { label: 'DISNEY+', url: 'https://www.disneyplus.com/ko-kr/browse/entity-d5413ef2-3233-4bf8-8d3c-2cfa8a0653e1' }
 	}
 };
