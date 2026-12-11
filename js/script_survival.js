@@ -169,7 +169,7 @@ const programData = {
 			rowClass: ""
 		},
 		{
-			name: "크라임씬 새 시즌",
+			name: "크라임씬 제로 시즌 2",
 			link: "",
 			year: "2027 예정",
 			sortYear: "",
@@ -392,15 +392,15 @@ const programData = {
 		},
 		{
 			name: "대탈출: 도시괴담",
-			link: "",
-			year: "2026 예정",
+			link: "https://kinolights.com/season/156021",
+			year: "2026",
 			sortYear: "2026-12",
 			broadcaster: "TVING",
-			ottName: "",
-			ottLink: "",
+			ottName: "TVING",
+			ottLink: "https://www.tving.com/contents/P001793986",
 			keywords: ["협동", "퍼즐", "미스터리", "방탈출", "어드벤처", "옴니버스"],
-			note: "",
-			rowClass: "table-primary"
+			note: '<a href="dtcu.html" target="_blank">회차별 정리 <i class="xi-external-link"></i></a>',
+			rowClass: ""
 		},
 		{
 			name: "씬의 퀴즈",
@@ -585,6 +585,19 @@ const programData = {
 			],
 			note: "",
 			rowClass: ""
+		},
+		{
+			name: "피의 게임 시즌 5",
+			link: "",
+			year: "2027 예정",
+			sortYear: "",
+			broadcaster: "WAVVE",
+			ottName: "",
+			ottLink: "",
+			keywords: ["서바이벌", "피지컬", "정치", "두뇌", "전략", "심리전"],
+			players: [],
+			note: "",
+			rowClass: "table-primary"
 		},
 		{
 			name: "생존남녀: 갈라진 세상",
@@ -791,7 +804,7 @@ const programData = {
 			rowClass: ""
 		},
 		{
-			name: "데블스 플랜",
+			name: "데블스 플랜 시즌 1",
 			link: "https://m.kinolights.com/title/116630",
 			year: "2023",
 			sortYear: "2023-09",
@@ -807,7 +820,7 @@ const programData = {
 			rowClass: ""
 		},
 		{
-			name: "데블스 플랜: 데스룸",
+			name: "데블스 플랜 시즌 2: 데스룸",
 			link: "https://m.kinolights.com/title/128769",
 			year: "2025",
 			sortYear: "2025-05",
@@ -823,16 +836,20 @@ const programData = {
 			rowClass: ""
 		},
 		{
-			name: "데블스 플랜: 데드 어게인",
+			name: "데블스 플랜 시즌 3: 데드 어게인",
 			link: "https://m.kinolights.com/title/149589",
-			year: "2026 예정",
+			year: "2026",
 			sortYear: "2026-11",
 			broadcaster: "NETFLIX",
-			ottName: "",
-			ottLink: "",
+			ottName: "NETFLIX",
+			ottLink: "https://www.netflix.com/kr/title/81653386",
 			keywords: ["서바이벌", "정치", "두뇌", "전략", "심리전"],
+			players: [
+				{ name: "현경렬", result: "우승" },
+				{ name: "장동민", result: "준우승" }
+			],
 			note: "",
-			rowClass: "table-primary"
+			rowClass: ""
 		},
 		{
 			name: "대학전쟁 시즌 1",
@@ -953,6 +970,19 @@ const programData = {
 			rowClass: ""
 		},
 		{
+			name: "더 커뮤니티 3",
+			link: "",
+			year: "2027 예정",
+			sortYear: "",
+			broadcaster: "WAVVE",
+			ottName: "",
+			ottLink: "",
+			keywords: [],
+			players: [],
+			note: "",
+			rowClass: "table-primary"
+		},
+		{
 			name: "미스터리 수사단 시즌 1",
 			link: "https://m.kinolights.com/title/129009",
 			year: "2024",
@@ -994,7 +1024,7 @@ const programData = {
 		{
 			name: "트리키 서바이벌 시즌 2",
 			link: "",
-			year: "미정", //2025년 촬영 추정
+			year: "미정", //2025년 1월 촬영 추정
 			sortYear: "",
 			broadcaster: "판타스트릭",
 			ottName: "유튜브 판타스트릭",
@@ -1094,6 +1124,19 @@ const programData = {
 			],
 			note: "웨이브에서도 시청가능",
 			rowClass: ""
+		},
+		{
+			name: "라이프스 게임 Life's Game 시즌 2",
+			link: "",
+			year: "2027 예정",
+			sortYear: "",
+			broadcaster: "LG그룹",
+			ottName: "",
+			ottLink: "",
+			keywords: [],
+			players: [],
+			note: "",
+			rowClass: "table-primary"
 		},
 		{
 			name: "노엑싯게임룸 NO EXIT GAME ROOM",
@@ -1244,6 +1287,19 @@ const programData = {
 			rowClass: ""
 		},
 		{
+			name: "베팅 온 팩트 시즌 2",
+			link: "",
+			year: "2027 예정",
+			sortYear: "",
+			broadcaster: "WAVVE",
+			ottName: "",
+			ottLink: "",
+			keywords: [],
+			players: [],
+			note: "",
+			rowClass: "table-primary"
+		},
+		{
 			name: "디코드 D:CODE",
 			link: "",
 			year: "2026",
@@ -1284,11 +1340,47 @@ const programData = {
 			rowClass: ""
 		},
 		{
+			name: "전설의 수사 파일럿",
+			link: "https://kinolights.com/season/154945",
+			year: "2026",
+			sortYear: "2026-09",
+			broadcaster: "WAVVE",
+			ottName: "WAVVE",
+			ottLink: "https://www.wavve.com/player/vod?programid=C9902_C99000000055",
+			keywords: ["추리", "미스터리", "협동", "드라마"],
+			note: "",
+			rowClass: ""
+		},
+		{
+			name: "전설의 수사 정규",
+			link: "",
+			year: "2027 예정",
+			sortYear: "",
+			broadcaster: "WAVVE",
+			ottName: "",
+			ottLink: "",
+			keywords: [],
+			note: "",
+			rowClass: "table-primary"
+		},
+		{
 			name: "배신자들 게임",
 			link: "",
 			year: "2026 예정",
 			sortYear: "",
 			broadcaster: "TVING",
+			ottName: "",
+			ottLink: "",
+			keywords: [],
+			note: "",
+			rowClass: "table-primary"
+		},
+		{
+			name: "아레나: 인간 vs. AI",
+			link: "",
+			year: "2027 예정",
+			sortYear: "",
+			broadcaster: "WAVVE",
 			ottName: "",
 			ottLink: "",
 			keywords: [],
@@ -1306,7 +1398,7 @@ const programData = {
 			keywords: [],
 			note: "",
 			rowClass: "table-primary"
-		}
+		}		
     ],
     cate02: [
         {
@@ -1536,6 +1628,18 @@ const programData = {
 			],
 			note: "",
 			rowClass: ""
+		},
+		{
+			name: "카드 한 장에 우정이 흔들리는 줄은 몰랐습니다만?",
+			link: "",
+			year: "2026 예정",
+			sortYear: "2026-12",
+			broadcaster: "ENA",
+			ottName: "Disney+",
+			ottLink: "",
+			keywords: [],
+			note: "",
+			rowClass: "table-primary"
 		}
     ]
 };

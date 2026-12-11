@@ -2039,6 +2039,32 @@ window.programData = {
 				{ storyteller: "김호영", title: "라스트 오더", link: "https://youtu.be/CCTan6V9dZQ", candles: 36, isWin: false, isFullCandles: false },
 				{ storyteller: "임철수", title: "낙원", link: "https://youtu.be/ps0IL5oTfkE", candles: 36, isWin: false, isFullCandles: false }
 			]
+		},
+		{
+			season: "시즌 6",
+			broadcaster: "MBC",
+			year: "2026",
+			otts: ["WAVVE"],
+			epNum: "18",
+			guests: ["김정난"],
+			stories: [
+				{ storyteller: "김아영", title: "강원도 펜션", link: "https://youtu.be/JCtFWP7ZzDE", candles: 30, isWin: false, isFullCandles: false },
+				{ storyteller: "김정난", title: "수혼제", link: "https://youtu.be/f35qVjaSeAg", candles: 40, isWin: false, isFullCandles: false },
+				{ storyteller: "김호영", title: "당집귀", link: "https://youtu.be/wGYUQ6T9p84", candles: 44, isWin: true, isFullCandles: true }
+			]
+		},
+		{
+			season: "시즌 6",
+			broadcaster: "MBC",
+			year: "2026",
+			otts: ["WAVVE"],
+			epNum: "20",
+			guests: ["카르멘", "유하", "지우"],
+			stories: [
+				{ storyteller: "지우", title: "질투", link: "https://youtu.be/5gz86CrZJLA", candles: 31, isWin: false, isFullCandles: false },
+				{ storyteller: "김호영", title: "야간민원", link: "https://youtu.be/eU1Dn02GW0w", candles: 44, isWin: true, isFullCandles: true },
+				{ storyteller: "유하", title: "상주달방", link: "https://youtu.be/oibrwD4dF5o", candles: 28, isWin: false, isFullCandles: false }
+			]
 		}
     ]
 };

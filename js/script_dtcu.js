@@ -22,6 +22,10 @@ const ottLinkMap = {
 		'TVING': 'https://www.tving.com/contents/P001772883',
 		'YOUTUBE': 'https://youtube.com/playlist?list=PLGmQK4hT0kOYD7KPWiXj9Sk3BruSzYp5N'
 	},
+	'대탈출: 도시괴담': {
+		'TVING': 'https://www.tving.com/contents/P001793986',
+		'YOUTUBE': 'https://youtube.com/playlist?list=PLdJ6EMPXOKjE&si=tysWh17LSbXQJ3E7'
+	},
 	'여고추리반 시즌 1': {
 		'TVING': 'https://www.tving.com/contents/P001433241',
 		'YOUTUBE': 'https://youtube.com/playlist?list=PLI0zAiPmVRvy9pbN5tLWESaK2kzAsirGR'
@@ -467,6 +471,36 @@ const dtcuData = [
 		members: ["강호동", "김동현", "유병재", "고경표", "백현", "여진구"],
 		keywords: ["이석정", "경성수호단", "신인류"],
 		note: "이석정 사망 / 금척으로 감염자 해독"
+	},
+
+	// ------------------------------------------
+	// 대탈출: 도시괴담 (2026)
+	// ------------------------------------------
+	{
+		program: "대탈출",
+		season: "도시괴담",
+		year: "2026",
+		otts: ["TVING", "YOUTUBE"],
+		epNum: "1~2",
+		epTitle: "인형 괴담",
+		isSuccess: true,
+		worldview: "독립",
+		members: ["김종민", "김동현", "신동", "유병재", "고경표", "승관"],
+		keywords: ["리틀솜이", "한솜이", "한인형", "숨바꼭질"],
+		note: "대장: 김종민 / 리틀솜이는 한인형 딸 한솜이의 강령 인형, 숨바꼭질 중 승관 인형화·제령 후 복원"
+	},
+	{
+		program: "대탈출",
+		season: "도시괴담",
+		year: "2026",
+		otts: ["TVING", "YOUTUBE"],
+		epNum: "3~4",
+		epTitle: "고액 알바 괴담",
+		isSuccess: true,
+		worldview: "독립",
+		members: ["김종민", "김동현", "신동", "유병재", "고경표", "승관"],
+		keywords: ["환영맨션", "판도라", "문연구", "8번 출구"],
+		note: "대장: 고경표 / 환영맨션 8번 출구식 순찰 후 문연구의 엘피스로 판도라 서버 삭제"
 	},
 
 	// ------------------------------------------

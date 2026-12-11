@@ -29,8 +29,8 @@ const teenieSeasonMeta = {
 	},
 	7: {
 		label: '7기', title: '쥬얼스타 캐치! 티니핑', theme: '스테이지 티니핑', year: '2026', offset: 182,
-		desc: '2026년 10월 기준 공개된 개체는 대부분 동물 모티프. 로열 티니핑 전원이 폼 체인지를 하며, 티니핑 본인이 직접 변신하는 시스템이다.',
-		caveat: '※ 2026년 10월 기준 공개된 정보이며, 레전드 티니핑(뮤즈핑·디바핑)은 추정입니다.'
+		desc: '로열 티니핑은 아이돌 그룹 티니즈로 활동하며, 전원이 폼 체인지를 하는 티니핑 본인 직접 변신 시스템이다.',
+		stream: { label: 'DISNEY+', url: 'https://www.disneyplus.com/ko-kr/browse/entity-d5413ef2-3233-4bf8-8d3c-2cfa8a0653e1' }
 	}
 };
 const teenieSeasonKeys = [1, 2, 3, 4, 5, 6, 7];
@@ -248,15 +248,28 @@ const teenieEpisodeSeeds = {
 		{ title: '거울 저 너머에', date: '2026.05.14', yt: '', note: '다이아나핑이 돌아온 뒤 나타난 강력한 거울이 로미와 티니핑들을 미로 같은 공간에 가둠', teenies: ['다이아나핑'], princess: [] },
 		{ title: '하나의 마음으로', date: '2026.05.21', yt: '', note: '미루아르가 로미와 다이아나핑, 로열핑들을 자신의 공간으로 데려가 공격함', teenies: ['이클립스핑', '다이아나핑', '젠틀핑', '집사 티니핑'], princess: ['루미너스', '다크니스'] }
 	],
-	// 7기는 2026년 11월 방영 예정 (제목 미공개)
-	7: Array.from({ length: 26 }, (_, i) => ({
-		title: '',
-		date: i === 0 ? '2026.11 (예정)' : '',
-		yt: '',
-		note: i === 0 ? '제목 미공개 · 2026년 11월 방영 예정' : '',
-		teenies: [],
-		princess: []
-	}))
+	7: [
+		{ title: '개막! 이모션 페스티벌', date: '2026.11.18', yt: 'oSpQtc-gKhQ', note: '이모션 페스티벌 개막, 레전드 뮤즈핑의 부재로 티니즈가 급히 무대에 오름 · 프린세스 비바하트 첫 변신', teenies: ['비바 하츄핑', '레몬핑', '체리핑', '라임핑', '라라핑', '뮤즈핑', '다해핑'], princess: ['비바하트'] },
+		{ title: '노래해, 쏭쏭핑', date: '2026.11.25', yt: '', note: '가수의 꿈을 안고 하모니 마을에서 노래하는 쏭쏭핑, 마법으로 사람들을 울리게 됨', teenies: ['쏭쏭핑'], princess: ['비바하트'] },
+		{ title: '티니즈 재결성!', date: '2026.12.02', yt: '', note: '로미, 하츄핑, 쏭쏭핑이 뜻밖의 사고로 미지의 공간에 갇힘', teenies: ['비바 하츄핑', '레몬핑', '체리핑', '라임핑', '쏭쏭핑'], princess: [] },
+		{ title: '티키핑, 타카핑의 이상한 날', date: '2026.12.09', yt: '', note: '멜로디 열차를 타고 하트로즈에 도착한 티키핑, 타카핑 · 하모니 마을 사람들이 박자를 잃기 시작함', teenies: ['티키핑', '타카핑'], princess: ['브릴란테'] },
+		{ title: '', date: '2026.12.16', yt: '', note: '', teenies: [], princess: [] },
+		{ title: '', date: '2026.12.23', yt: '', note: '', teenies: [], princess: [] },
+		{ title: '', date: '2026.12.30', yt: '', note: '', teenies: [], princess: [] },
+		{ title: '', date: '2027.01.06', yt: '', note: '', teenies: [], princess: [] },
+		{ title: '', date: '2027.01.13', yt: '', note: '', teenies: [], princess: [] },
+		{ title: '', date: '2027.01.20', yt: '', note: '', teenies: [], princess: [] },
+		{ title: '', date: '2027.01.27', yt: '', note: '', teenies: [], princess: [] },
+		{ title: '', date: '2027.02.03', yt: '', note: '', teenies: [], princess: [] },
+		{ title: '', date: '2027.02.10', yt: '', note: '', teenies: [], princess: [] },
+		{ title: '', date: '2027.02.17', yt: '', note: '', teenies: [], princess: [] },
+		{ title: '', date: '2027.02.24', yt: '', note: '', teenies: [], princess: [] },
+		{ title: '', date: '2027.03.03', yt: '', note: '', teenies: [], princess: [] },
+		{ title: '', date: '2027.03.10', yt: '', note: '', teenies: [], princess: [] },
+		{ title: '', date: '2027.03.17', yt: '', note: '', teenies: [], princess: [] },
+		{ title: '', date: '2027.03.24', yt: '', note: '', teenies: [], princess: [] },
+		{ title: '', date: '2027.03.31', yt: '', note: '', teenies: [], princess: [] }
+	],
 };
 
 // ==========================================
@@ -501,39 +514,40 @@ addTeenie(6, 'etc', [
 	{ name: '집사 티니핑', note: '집계 제외' }
 ]);
 
-// ---------- 7기 쥬얼스타 티니핑 (2026년 10월 기준 공개 개체) ----------
+// ---------- 7기 쥬얼스타 티니핑 (20) ----------
 addTeenie(7, 'royal', [
-	{ name: '하츄핑', form: '비바 하츄핑', note: '프린세스 비바하트' },
-	{ name: '레몬핑', note: '프린세스 브릴란테' },
-	{ name: '체리핑', note: '프린세스 칸타빌레' },
-	{ name: '라임핑', note: '프린세스 폴리포니' }
+	{ name: '하츄핑', form: '비바 하츄핑', note: '프린세스 비바하트, 사랑의 티니핑 · 티니즈', mv: '05p1ynAi-DQ' },
+	{ name: '레몬핑', note: '프린세스 브릴란테, 주목의 티니핑 · 티니즈', mv: '05p1ynAi-DQ' },
+	{ name: '체리핑', note: '프린세스 칸타빌레, 노력의 티니핑 · 티니즈', mv: '05p1ynAi-DQ' },
+	{ name: '라임핑', note: '프린세스 폴리포니, 비트의 티니핑 · 티니즈', mv: '05p1ynAi-DQ' }
 ]);
 addTeenie(7, 'legend', [
-	{ name: '뮤즈핑', note: '레전드 티니핑으로 추정(미확정)' },
-	{ name: '디바핑', note: '레전드 티니핑으로 추정(미확정)' }
+	{ name: '뮤즈핑', note: '레전드 티니핑, 찬미의 티니핑' },
+	{ name: '디바핑', note: '레전드 티니핑, 변주의 티니핑' }
 ]);
 addTeenie(7, 'normal', [
-	{ name: '쏭쏭핑' },
-	{ name: '아리아핑' },
-	{ name: '아서핑' },
-	{ name: '낭낭핑' },
-	{ name: '냐냥핑' },
-	{ name: '폴짝핑' },
-	{ name: '시고르핑' },
-	{ name: '코디핑' },
-	{ name: '잉잉핑' },
-	{ name: '앙앙핑' },
-	{ name: '빠밤핑' },
-	{ name: '팡팡핑' },
-	{ name: '티키핑' },
-	{ name: '타카핑' }
+	{ name: '쏭쏭핑', note: '진심의 티니핑, 솔로 가수', intro: 'V28KKTWrVFA', mv: 'DrvzKaESWK0' },
+	{ name: '티키핑', note: '댄싱 베어 듀오, 티키타카의 티니핑 · 타카핑과 하나의 메달 공유', intro: 'koFHsx3sL_Y', mv: 'nazMORU19jc' },
+	{ name: '타카핑', note: '댄싱 베어 듀오, 티키타카의 티니핑 · 티키핑과 하나의 메달 공유', intro: 'koFHsx3sL_Y', mv: 'nazMORU19jc' },
+	{ name: '아서핑', note: '뮤지컬의 티니핑', mv: '0mqagNrY03Q' },
+	{ name: '낭낭핑', note: '뮤지컬의 티니핑', mv: '0mqagNrY03Q' },
+	{ name: '아리아핑', note: '오페라의 티니핑, 오페라 가수' },	
+	{ name: '냐냥핑', note: '밴드 보컬, 고양이 티니핑' },
+	{ name: '폴짝핑', note: '밴드 기타, 토끼 티니핑' },
+	{ name: '시고르핑', note: '밴드 드럼, 강아지 티니핑' },
+	{ name: '코디핑', note: '꾸밈의 티니핑, 스타일리스트 · 마법 캐리어(메이크업 박스)로 맞는 옷을 꺼내 코디해 줌' },
+	{ name: '잉잉핑', note: '달의 티니핑, 아기 티니핑 · 앙앙핑과 하나의 메달 공유' },
+	{ name: '앙앙핑', note: '태양의 티니핑, 아기 티니핑 · 잉잉핑과 하나의 메달 공유' },
+	{ name: '빠밤핑', note: '스테이지 티니핑' },
+	{ name: '팡팡핑', note: '스테이지 티니핑' },
+	
 ]);
 addTeenie(7, 'etc', [
-	{ name: '마린핑', note: 'PLAVE 콜라보 티니핑' },
-	{ name: '비타핑', note: 'PLAVE 콜라보 티니핑' },
-	{ name: '포포핑', note: 'PLAVE 콜라보 티니핑' },
-	{ name: '불꽃핑', note: 'PLAVE 콜라보 티니핑' },
-	{ name: '까밍핑', note: 'PLAVE 콜라보 티니핑' }
+	{ name: '마린핑', note: 'PLAVE 콜라보 티니핑 · 작중 그룹명 핑레이브' },
+	{ name: '비타핑', note: 'PLAVE 콜라보 티니핑 · 작중 그룹명 핑레이브' },
+	{ name: '포포핑', note: 'PLAVE 콜라보 티니핑 · 작중 그룹명 핑레이브' },
+	{ name: '불꽃핑', note: 'PLAVE 콜라보 티니핑 · 작중 그룹명 핑레이브' },
+	{ name: '까밍핑', note: 'PLAVE 콜라보 티니핑 · 작중 그룹명 핑레이브' }
 ]);
 
 // ==========================================
