@@ -8,7 +8,7 @@ const teenieSeasonMeta = {
 	},
 	2: {
 		label: '2기', title: '반짝반짝 캐치! 티니핑', theme: '보석 티니핑', year: '2021', offset: 52,
-		desc: '보석을 모티브로 만들어진 티니핑. 각자 상징 보석을 지니고 있으며, 2기부터 시즌당 26부작으로 고정되었다.'
+		desc: '보석을 모티브로 만들어진 티니핑. 각자 상징 보석을 지니고 있으며, 2~6기는 시즌당 26부작으로 고정되었다.'
 	},
 	3: {
 		label: '3기', title: '알쏭달쏭 캐치! 티니핑', theme: '열쇠 티니핑', year: '2022', offset: 78,
@@ -1307,7 +1307,7 @@ function renderGradeSummary() {
 
 	$el.html(
 		`<div>1~6기: ${fmt(tva)}</div>` +
-		`<div>7기: ${fmt(s7)} <small class="text-muted">· 2026년 10월 기준 공개 개체, 레전드(뮤즈핑·디바핑)는 추정</small></div>` +
+		`<div>7기: ${fmt(s7)} <small class="text-muted">· 20부작</small></div>` +
 		`<div>극장판: ${fmt(movie)} <small class="text-muted">· 전용 ${movieExclusive}종 + 폼 변형 ${movieForm}종(사랑의 하츄핑·머메이드 하츄핑)</small></div>`
 	);
 }
